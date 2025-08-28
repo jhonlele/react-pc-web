@@ -1,0 +1,11 @@
+{
+  "typescript.tsdk": "node_modules/typescript/lib",
+  "cSpell.words": [
+    "attributify",
+    "cssnano",
+    "datetime",
+    "tailwindcss",
+    "unocss",
+    "ianvs"
+  ]
+}
